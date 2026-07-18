@@ -1,4 +1,5 @@
 # Spam Email Classifier
+## Live Demo: https://emailapppy-efncm7ugtafyujc3btwbvi.streamlit.app/
 ## Internship Acknowledgment
 
 This project was developed as part of my internship at **Codec Technology**, 
