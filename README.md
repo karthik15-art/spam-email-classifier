@@ -1,5 +1,11 @@
 # Spam Email Classifier
+## Internship Acknowledgment
 
+This project was developed as part of my internship at **Codec Technology**, 
+where I was tasked with building a machine learning model to detect and 
+filter spam emails. It demonstrates a complete ML workflow — from text 
+preprocessing and feature extraction (TF-IDF) to model training (Naive 
+Bayes, SVM), evaluation, and deployment as a live web app.
 Detects and filters spam emails using text classification (Naive Bayes and
 Linear SVM), trained on TF-IDF features extracted from email content.
 
